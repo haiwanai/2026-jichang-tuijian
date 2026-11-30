@@ -17,19 +17,21 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 18 篇：
 - [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/) · 2026-11-30
 - [宿舍四人合租机场怎么选：8 台设备，每人摊多少](https://haiwanai.com/scenario/student/dorm-four-share-airport/) · 2026-11-30
+- [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
+- [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
 - [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
 - [2026年prprCloud机场测评：它只标了一个刻度价，而那个价正好是全池中位线](https://haiwanai.com/review/prprcloud/) · 2026-11-29
-- [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
-- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
 - **2026-11-30** [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/)
 - **2026-11-30** [宿舍四人合租机场怎么选：8 台设备，每人摊多少](https://haiwanai.com/scenario/student/dorm-four-share-airport/)
+- **2026-11-30** [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/)
+- **2026-11-30** [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/)
 - **2026-11-29** [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/)
 - **2026-11-29** [2026年prprCloud机场测评：它只标了一个刻度价，而那个价正好是全池中位线](https://haiwanai.com/review/prprcloud/)
 - **2026-11-28** [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/)
@@ -40,12 +42,10 @@
 - **2026-11-24** [2026年SakuraCat机场测评：过了 8.8 元，每加一元买到的流量一档比一档少](https://haiwanai.com/review/sakuracat/)
 - **2026-11-23** [速界机场跑路了吗？2026年11月面板接口全线 502 的三条独立反馈核查](https://haiwanai.com/paolu/sujie-paolu-evidence-20261123/)
 - **2026-11-23** [Netflix 日区涨价：老会员 12 月前算清三笔账](https://haiwanai.com/scenario/streaming/netflix-jp-price-hike/)
-- **2026-11-22** [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/)
-- **2026-11-22** [安妮office（原ANYLAND）跑路了吗？2026年11月节点全红与客服静默核查](https://haiwanai.com/paolu/annioffice-paolu-evidence-20261122/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（56 篇）
+## 📚 站内内容目录（58 篇）
 
 ### 机场深评（25 篇）
 
@@ -75,7 +75,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（17 篇）
+### 任务攻略（19 篇）
 
 **AI 工具**（6）
 - [12 月起 ChatGPT 和 Codex 共用一个额度：Plus 用户先查三处](https://haiwanai.com/scenario/ai/chatgpt-codex-usage-pool/) · 2026-11-26
@@ -85,14 +85,19 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
+**桌面端**（3）
+- [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
+- [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
+- [Mac 版 Gemini 电脑操控：国内怎么用，先备三样](https://haiwanai.com/scenario/desktop/gemini-mac-computer-use/) · 2026-11-20
+
 **开发部署**（3）
 - [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
 - [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
 - [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
 
-**桌面端**（2）
-- [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
-- [Mac 版 Gemini 电脑操控：国内怎么用，先备三样](https://haiwanai.com/scenario/desktop/gemini-mac-computer-use/) · 2026-11-20
+**流媒体解锁**（2）
+- [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
+- [Netflix 日区涨价：老会员 12 月前算清三笔账](https://haiwanai.com/scenario/streaming/netflix-jp-price-hike/) · 2026-11-23
 
 **设计出图**（2）
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
@@ -103,9 +108,6 @@
 
 **跨境卖家**（1）
 - [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
-
-**流媒体解锁**（1）
-- [Netflix 日区涨价：老会员 12 月前算清三笔账](https://haiwanai.com/scenario/streaming/netflix-jp-price-hike/) · 2026-11-23
 
 **家长/学生机**（1）
 - [三口之家机场怎么选：100 元预算，三台设备怎么分](https://haiwanai.com/scenario/parent/family-three-budget-airport/) · 2026-11-18
@@ -847,4 +849,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-11-30 17:58（UTC+8）· 最近提交 2026-11-30 18:20</sub>
+<sub>数据快照 2026-11-30 17:58（UTC+8）· 最近提交 2026-11-30 22:30</sub>
