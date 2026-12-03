@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 17 篇：
+- [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/) · 2026-12-03
 - [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/) · 2026-12-02
 - [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
 - [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/) · 2026-11-30
 - [宿舍四人合租机场怎么选：8 台设备，每人摊多少](https://haiwanai.com/scenario/student/dorm-four-share-airport/) · 2026-11-30
 - [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
-- [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-03** [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/)
 - **2026-12-02** [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/)
 - **2026-12-01** [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/)
 - **2026-11-30** [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/)
@@ -41,11 +42,10 @@
 - **2026-11-26** [12 月起 ChatGPT 和 Codex 共用一个额度：Plus 用户先查三处](https://haiwanai.com/scenario/ai/chatgpt-codex-usage-pool/)
 - **2026-11-25** [Google AI 黑五五折：老用户 11 月 26 日前怎么续年付](https://haiwanai.com/scenario/ai/google-ai-black-friday/)
 - **2026-11-24** [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/)
-- **2026-11-24** [2026年SakuraCat机场测评：过了 8.8 元，每加一元买到的流量一档比一档少](https://haiwanai.com/review/sakuracat/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（60 篇）
+## 📚 站内内容目录（61 篇）
 
 ### 机场深评（25 篇）
 
@@ -75,7 +75,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（21 篇）
+### 任务攻略（22 篇）
 
 **AI 工具**（7）
 - [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/) · 2026-12-02
@@ -107,6 +107,9 @@
 **设计出图**（2）
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
 - [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
+
+**商务办公**（1）
+- [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/) · 2026-12-03
 
 **学生党**（1）
 - [宿舍四人合租机场怎么选：8 台设备，每人摊多少](https://haiwanai.com/scenario/student/dorm-four-share-airport/) · 2026-11-30
@@ -851,4 +854,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-03 17:54（UTC+8）· 最近提交 2026-12-03 18:20</sub>
+<sub>数据快照 2026-12-03 17:54（UTC+8）· 最近提交 2026-12-03 22:30</sub>
