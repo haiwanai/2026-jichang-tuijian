@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 17 篇：
+- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
 - [Tspeedcat 还能用吗？维护页挂了 8 天，三个入口全部 503（2026 年 12 月 4 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261204/) · 2026-12-04
 - [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/) · 2026-12-04
 - [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/) · 2026-12-03
 - [二猫云、Fastlink 还能用吗？2026年12月3日两家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261203/) · 2026-12-03
 - [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/) · 2026-12-02
-- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-05** [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/)
 - **2026-12-04** [Tspeedcat 还能用吗？维护页挂了 8 天，三个入口全部 503（2026 年 12 月 4 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261204/)
 - **2026-12-04** [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/)
 - **2026-12-03** [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/)
@@ -41,11 +42,10 @@
 - **2026-11-29** [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/)
 - **2026-11-29** [2026年prprCloud机场测评：它只标了一个刻度价，而那个价正好是全池中位线](https://haiwanai.com/review/prprcloud/)
 - **2026-11-28** [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/)
-- **2026-11-27** [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（64 篇）
+## 📚 站内内容目录（65 篇）
 
 ### 机场深评（25 篇）
 
@@ -75,7 +75,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（23 篇）
+### 任务攻略（24 篇）
 
 **AI 工具**（8）
 - [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/) · 2026-12-04
@@ -87,6 +87,11 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
+**跨境卖家**（3）
+- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
+- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
+- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
+
 **桌面端**（3）
 - [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
 - [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
@@ -96,10 +101,6 @@
 - [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
 - [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
 - [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
-
-**跨境卖家**（2）
-- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
-- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
 **流媒体解锁**（2）
 - [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
@@ -857,4 +858,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-05 17:59（UTC+8）· 最近提交 2026-12-05 18:20</sub>
+<sub>数据快照 2026-12-05 17:59（UTC+8）· 最近提交 2026-12-05 22:30</sub>
