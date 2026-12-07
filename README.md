@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 18 篇：
+站内近 10 天新发布 19 篇：
+- [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
 - [天行DPN 跑路了吗？面板还在、六个入口倒了四个；Tspeedcat 域名已彻底消失（2026 年 12 月 6 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261206/) · 2026-12-06
 - [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
 - [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
 - [iNetS 跑路了吗？官网卡在安全验证、节点崩了半个月；花云批量删号是另一回事（2026 年 12 月 5 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261205/) · 2026-12-05
 - [Tspeedcat 还能用吗？维护页挂了 8 天，三个入口全部 503（2026 年 12 月 4 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261204/) · 2026-12-04
-- [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/) · 2026-12-04
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-07** [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/)
 - **2026-12-06** [天行DPN 跑路了吗？面板还在、六个入口倒了四个；Tspeedcat 域名已彻底消失（2026 年 12 月 6 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261206/)
 - **2026-12-06** [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/)
 - **2026-12-05** [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/)
@@ -41,11 +42,10 @@
 - **2026-11-30** [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/)
 - **2026-11-30** [宿舍四人合租机场怎么选：8 台设备，每人摊多少](https://haiwanai.com/scenario/student/dorm-four-share-airport/)
 - **2026-11-30** [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/)
-- **2026-11-30** [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（68 篇）
+## 📚 站内内容目录（69 篇）
 
 ### 机场深评（25 篇）
 
@@ -75,9 +75,10 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（25 篇）
+### 任务攻略（26 篇）
 
-**AI 工具**（8）
+**AI 工具**（9）
+- [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
 - [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/) · 2026-12-04
 - [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/) · 2026-12-02
 - [12 月起 ChatGPT 和 Codex 共用一个额度：Plus 用户先查三处](https://haiwanai.com/scenario/ai/chatgpt-codex-usage-pool/) · 2026-11-26
@@ -860,4 +861,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-07 17:58（UTC+8）· 最近提交 2026-12-07 18:20</sub>
+<sub>数据快照 2026-12-07 17:58（UTC+8）· 最近提交 2026-12-07 22:30</sub>
