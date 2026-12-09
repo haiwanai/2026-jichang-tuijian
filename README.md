@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 19 篇：
+站内近 10 天新发布 20 篇：
+- [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
 - [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/) · 2026-12-08
 - [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
 - [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
 - [天行DPN 跑路了吗？面板还在、六个入口倒了四个；Tspeedcat 域名已彻底消失（2026 年 12 月 6 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261206/) · 2026-12-06
 - [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
-- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-09** [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/)
 - **2026-12-08** [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/)
 - **2026-12-08** [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/)
 - **2026-12-07** [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-03** [二猫云、Fastlink 还能用吗？2026年12月3日两家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261203/)
 - **2026-12-02** [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/)
 - **2026-12-01** [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/)
-- **2026-11-30** [魔法喵、星岛梦、微风网络还能用吗？2026年11月30日三家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261130/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（71 篇）
+## 📚 站内内容目录（72 篇）
 
 ### 机场深评（25 篇）
 
@@ -75,7 +75,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（27 篇）
+### 任务攻略（28 篇）
 
 **AI 工具**（9）
 - [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
@@ -88,16 +88,17 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
+**设计出图**（4）
+- [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
+- [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
+- [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
+- [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
+
 **开发部署**（4）
 - [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
 - [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
 - [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
 - [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
-
-**设计出图**（3）
-- [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
-- [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
-- [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
 
 **跨境卖家**（3）
 - [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
@@ -863,4 +864,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-09 17:59（UTC+8）· 最近提交 2026-12-09 18:20</sub>
+<sub>数据快照 2026-12-09 17:59（UTC+8）· 最近提交 2026-12-09 22:30</sub>
