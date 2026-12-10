@@ -15,19 +15,22 @@
 <a name="update"></a>
 ## 📢 本期更新（2026-12-10）
 
-今日更新：新增 U1S1、云小狐
+今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 18 篇：
+站内近 10 天新发布 21 篇：
+- [云小狐 横评：4 个套餐对比与适合谁](https://haiwanai.com/review/云小狐/) · 2026-12-10
+- [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
+- [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/) · 2026-12-10
 - [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
 - [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/) · 2026-12-08
 - [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
-- [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
-- [天行DPN 跑路了吗？面板还在、六个入口倒了四个；Tspeedcat 域名已彻底消失（2026 年 12 月 6 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261206/) · 2026-12-06
-- [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-10** [云小狐 横评：4 个套餐对比与适合谁](https://haiwanai.com/review/云小狐/)
+- **2026-12-10** [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/)
+- **2026-12-10** [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/)
 - **2026-12-09** [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/)
 - **2026-12-08** [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/)
 - **2026-12-08** [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/)
@@ -39,16 +42,15 @@
 - **2026-12-04** [Tspeedcat 还能用吗？维护页挂了 8 天，三个入口全部 503（2026 年 12 月 4 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261204/)
 - **2026-12-04** [ChatGPT Dots 国内怎么用：Plus 用户先确认四件事](https://haiwanai.com/scenario/ai/chatgpt-dots-cn/)
 - **2026-12-03** [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/)
-- **2026-12-03** [二猫云、Fastlink 还能用吗？2026年12月3日两家异常机场实测](https://haiwanai.com/paolu/yichang-tracking-20261203/)
-- **2026-12-02** [GPT-6.2 Cyber 国内怎么用：12 月只对企业开三条入口](https://haiwanai.com/scenario/ai/gpt-6-2-cyber-cn/)
-- **2026-12-01** [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（72 篇）
+## 📚 站内内容目录（75 篇）
 
-### 机场深评（25 篇）
+### 机场深评（27 篇）
 
+- [云小狐 横评：4 个套餐对比与适合谁](https://haiwanai.com/review/云小狐/) · 2026-12-10
+- [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/) · 2026-12-10
 - [2026年prprCloud机场测评：它只标了一个刻度价，而那个价正好是全池中位线](https://haiwanai.com/review/prprcloud/) · 2026-11-29
 - [2026年SakuraCat机场测评：过了 8.8 元，每加一元买到的流量一档比一档少](https://haiwanai.com/review/sakuracat/) · 2026-11-24
 - [2026酷酷云测评：全节点1倍率写进价签，100GB真能用100GB](https://haiwanai.com/review/酷酷云/) · 2026-11-18
@@ -75,7 +77,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（28 篇）
+### 任务攻略（29 篇）
 
 **AI 工具**（9）
 - [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
@@ -88,7 +90,8 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
-**设计出图**（4）
+**设计出图**（5）
+- [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
 - [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
 - [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
@@ -623,7 +626,7 @@
 | 流媒体 / AI | 全球流媒体解锁，热门平台随心看 |
 | 套餐数量 | 7 档 |
 | 官网 | [前往](https://haiwanlink.com/69?site=13hao) |
-| 站内深评 | 待补 |
+| 站内深评 | [完整测评](https://haiwanai.com/review/u1s1/) |
 
 **U1S1 全部套餐**（数据快照 2026-12-10）
 
@@ -894,4 +897,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-10 17:59（UTC+8）· 最近提交 2026-12-10 18:20</sub>
+<sub>数据快照 2026-12-10 17:59（UTC+8）· 最近提交 2026-12-10 22:30</sub>
