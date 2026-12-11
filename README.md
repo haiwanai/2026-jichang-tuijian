@@ -1,6 +1,6 @@
 # 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（27 家，每日同步）
 
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--10-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-27%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-182%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-243%20%E5%AE%B6-ff5252)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--11-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-27%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-182%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-243%20%E5%AE%B6-ff5252)
 
 这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：27 家在营机场，182 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
 
@@ -13,11 +13,11 @@
 - [10 元以内](#cheap) · [10–20 元](#mid) · [20 元以上](#high) · [单 GB 最便宜](#value) · [跑路预警](#paolu)
 
 <a name="update"></a>
-## 📢 本期更新（2026-12-10）
+## 📢 本期更新（2026-12-11）
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 21 篇：
+站内近 10 天新发布 17 篇：
 - [云小狐 横评：4 个套餐对比与适合谁](https://haiwanai.com/review/云小狐/) · 2026-12-10
 - [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
 - [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/) · 2026-12-10
@@ -187,10 +187,10 @@
 | [大象网络](https://haiwanlink.com/33?site=13hao) | 35 元 | 35 元 | 300GB | 0.117 | 4 | 在营 |
 | [悠兔](https://haiwanlink.com/13?site=13hao) | 39 元 | 39 元 | 150GB | 0.260 | 7 | 在营 |
 | [Nexitally](https://haiwanlink.com/58?site=13hao) | 74.55 元 | 74.55 元 | 200GB/31天 | 0.373 | 8 | 在营 |
-| [wgetcloud](https://haiwanlink.com/55?site=13hao) | — | — | 230GB（30天重置，季付档显示）；月付160GB、年付280GB | — | 3 | 在营 |
-| [一枝红杏](https://haiwanlink.com/16?site=13hao) | — | — | 100GB | — | 2 | 在营 |
-| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [BoostNet](https://haiwanlink.com/21?site=13hao) | — | — | 20GB | — | 5 | 在营 |
+| [一枝红杏](https://haiwanlink.com/16?site=13hao) | — | — | 100GB | — | 2 | 在营 |
+| [wgetcloud](https://haiwanlink.com/55?site=13hao) | — | — | 230GB（30天重置，季付档显示）；月付160GB、年付280GB | — | 3 | 在营 |
+| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [TAG](https://haiwanlink.com/54?site=13hao) | 114 元 | 114 元 | 500 GB（重置） | 0.228 | 6 | 在营 |
 
 <a name="cheap"></a>
@@ -897,4 +897,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-10 17:59（UTC+8）· 最近提交 2026-12-10 22:30</sub>
+<sub>数据快照 2026-12-11 17:58（UTC+8）· 最近提交 2026-12-11 18:20</sub>
