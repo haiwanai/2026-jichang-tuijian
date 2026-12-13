@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 17 篇：
+站内近 10 天新发布 18 篇：
+- [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
 - [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/) · 2026-12-11
 - [2026年云小狐机场测评：唯一的半年档单价最贵，押金还比年付入门档贵 9 元](https://haiwanai.com/review/云小狐/) · 2026-12-11
 - [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
 - [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/) · 2026-12-10
-- [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-13** [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/)
 - **2026-12-12** [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/)
 - **2026-12-11** [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/)
 - **2026-12-11** [2026年云小狐机场测评：唯一的半年档单价最贵，押金还比年付入门档贵 9 元](https://haiwanai.com/review/云小狐/)
@@ -41,11 +42,10 @@
 - **2026-12-06** [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/)
 - **2026-12-05** [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/)
 - **2026-12-05** [iNetS 跑路了吗？官网卡在安全验证、节点崩了半个月；花云批量删号是另一回事（2026 年 12 月 5 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261205/)
-- **2026-12-04** [Tspeedcat 还能用吗？维护页挂了 8 天，三个入口全部 503（2026 年 12 月 4 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261204/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（77 篇）
+## 📚 站内内容目录（78 篇）
 
 ### 机场深评（27 篇）
 
@@ -77,7 +77,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（31 篇）
+### 任务攻略（32 篇）
 
 **AI 工具**（11）
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
@@ -92,18 +92,19 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
+**开发部署**（5）
+- [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
+- [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
+- [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
+- [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
+- [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
+
 **设计出图**（5）
 - [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
 - [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/) · 2026-12-09
 - [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
 - [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
-
-**开发部署**（4）
-- [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
-- [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
-- [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
-- [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
 
 **跨境卖家**（3）
 - [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
@@ -899,4 +900,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-13 17:59（UTC+8）· 最近提交 2026-12-13 18:20</sub>
+<sub>数据快照 2026-12-13 17:59（UTC+8）· 最近提交 2026-12-13 22:30</sub>
