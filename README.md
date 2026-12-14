@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 17 篇：
+站内近 10 天新发布 18 篇：
+- [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/) · 2026-12-14
 - [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/) · 2026-12-14
 - [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
 - [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/) · 2026-12-11
 - [2026年云小狐机场测评：唯一的半年档单价最贵，押金还比年付入门档贵 9 元](https://haiwanai.com/review/云小狐/) · 2026-12-11
-- [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-14** [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/)
 - **2026-12-14** [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/)
 - **2026-12-13** [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/)
 - **2026-12-12** [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-07** [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/)
 - **2026-12-06** [天行DPN 跑路了吗？面板还在、六个入口倒了四个；Tspeedcat 域名已彻底消失（2026 年 12 月 6 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261206/)
 - **2026-12-06** [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/)
-- **2026-12-05** [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（79 篇）
+## 📚 站内内容目录（80 篇）
 
 ### 机场深评（27 篇）
 
@@ -66,7 +66,7 @@
 - [2026年山水云机场测评：月付 500G 每 GB 7 分 8，99 元的 100G 包 9 毛 9](https://haiwanai.com/review/山水云/) · 2026-11-18
 - [2026年大象网络机场测评：35 元买日本住宅 IP，55 元买美国原生，500 元买独占](https://haiwanai.com/review/大象网络/) · 2026-11-18
 - [2026年夜煞云机场测评：付得越久越贵，4.83 元的月均最低，每 GB 却最贵](https://haiwanai.com/review/夜煞云/) · 2026-11-18
-- [2026年仙路湾机场测评：不限时包买 100G 还是 1000G，单价都是 0.50 元](https://haiwanai.com/review/仙路湾/) · 2026-11-18
+- [2026年仙路湾机场测评：不过期流量固定乘 2.5，四个包翻倍买一分不降](https://haiwanai.com/review/仙路湾/) · 2026-11-18
 - [2026年一枝红杏机场测评：只卖年付，8.25 元/月的底价要先押一年](https://haiwanai.com/review/一枝红杏/) · 2026-11-18
 - [2026年wgetcloud机场测评：月费不变，月付 160G、季付 230G、年付 280G](https://haiwanai.com/review/wgetcloud/) · 2026-11-18
 - [2026年TAG机场测评：114 元档加一次 87 元重置，比 219 元的档还便宜](https://haiwanai.com/review/tag/) · 2026-11-18
@@ -77,7 +77,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（32 篇）
+### 任务攻略（33 篇）
 
 **AI 工具**（11）
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
@@ -119,6 +119,9 @@
 **流媒体解锁**（2）
 - [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
 - [Netflix 日区涨价：老会员 12 月前算清三笔账](https://haiwanai.com/scenario/streaming/netflix-jp-price-hike/) · 2026-11-23
+
+**金融行情**（1）
+- [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/) · 2026-12-14
 
 **商务办公**（1）
 - [谷歌翻译实时同传怎么用：出差前先调好三样](https://haiwanai.com/scenario/business/google-live-translate-cn/) · 2026-12-03
@@ -901,4 +904,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-14 17:59（UTC+8）· 最近提交 2026-12-14 18:20</sub>
+<sub>数据快照 2026-12-14 17:59（UTC+8）· 最近提交 2026-12-14 22:30</sub>
