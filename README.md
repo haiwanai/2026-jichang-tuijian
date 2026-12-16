@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 17 篇：
+- [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
 - [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/) · 2026-12-15
 - [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/) · 2026-12-15
 - [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/) · 2026-12-14
 - [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/) · 2026-12-14
 - [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
-- [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-16** [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/)
 - **2026-12-15** [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/)
 - **2026-12-15** [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/)
 - **2026-12-14** [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/)
@@ -41,11 +42,10 @@
 - **2026-12-09** [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/)
 - **2026-12-08** [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/)
 - **2026-12-08** [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/)
-- **2026-12-07** [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（82 篇）
+## 📚 站内内容目录（83 篇）
 
 ### 机场深评（27 篇）
 
@@ -77,7 +77,7 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（34 篇）
+### 任务攻略（35 篇）
 
 **AI 工具**（11）
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
@@ -106,16 +106,17 @@
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
 - [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
 
+**跨境卖家**（4）
+- [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
+- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
+- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
+- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
+
 **桌面端**（4）
 - [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/) · 2026-12-15
 - [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
 - [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
 - [Mac 版 Gemini 电脑操控：国内怎么用，先备三样](https://haiwanai.com/scenario/desktop/gemini-mac-computer-use/) · 2026-11-20
-
-**跨境卖家**（3）
-- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
-- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
-- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
 **流媒体解锁**（2）
 - [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
@@ -906,4 +907,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-16 17:59（UTC+8）· 最近提交 2026-12-16 18:20</sub>
+<sub>数据快照 2026-12-16 17:59（UTC+8）· 最近提交 2026-12-16 22:30</sub>
