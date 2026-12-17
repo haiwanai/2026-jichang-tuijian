@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 17 篇：
+- [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
 - [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
 - [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/) · 2026-12-16
 - [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/) · 2026-12-15
 - [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/) · 2026-12-15
 - [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/) · 2026-12-14
-- [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/) · 2026-12-14
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-17** [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/)
 - **2026-12-16** [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/)
 - **2026-12-16** [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/)
 - **2026-12-15** [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-10** [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/)
 - **2026-12-10** [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/)
 - **2026-12-09** [Nano Banana 3 国内怎么用：美工先过入口、账号、线路三关](https://haiwanai.com/scenario/design/nano-banana-3-cn/)
-- **2026-12-08** [速蜂swift-bee 跑路了吗？官网 11 月 29 日起打不开；坤坤云域名只剩空壳（2026 年 12 月 8 日实测）](https://haiwanai.com/paolu/yichang-tracking-20261208/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（84 篇）
+## 📚 站内内容目录（85 篇）
 
 ### 机场深评（27 篇）
 
@@ -65,7 +65,7 @@
 - [2026年悠兔机场测评：同一个 79 元，一边 500G 一个月，一边 150G 三个月](https://haiwanai.com/review/悠兔/) · 2026-11-18
 - [2026年山水云机场测评：月付 500G 每 GB 7 分 8，99 元的 100G 包 9 毛 9](https://haiwanai.com/review/山水云/) · 2026-11-18
 - [2026年大象网络机场测评：35 元买日本住宅 IP，55 元买美国原生，500 元买独占](https://haiwanai.com/review/大象网络/) · 2026-11-18
-- [2026年夜煞云机场测评：付得越久越贵，4.83 元的月均最低，每 GB 却最贵](https://haiwanai.com/review/夜煞云/) · 2026-11-18
+- [2026年夜煞云机场测评：付得越久越贵，58 元年付摊到 4.83 元/月，每 GB 却最贵](https://haiwanai.com/review/夜煞云/) · 2026-11-18
 - [2026年仙路湾机场测评：不过期流量固定乘 2.5，四个包翻倍买一分不降](https://haiwanai.com/review/仙路湾/) · 2026-11-18
 - [2026年一枝红杏机场测评：只卖年付，8.25 元/月的底价要先押一年](https://haiwanai.com/review/一枝红杏/) · 2026-11-18
 - [2026年wgetcloud机场测评：月费不变，月付 160G、季付 230G、年付 280G](https://haiwanai.com/review/wgetcloud/) · 2026-11-18
@@ -77,9 +77,10 @@
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（35 篇）
+### 任务攻略（36 篇）
 
-**AI 工具**（11）
+**AI 工具**（12）
+- [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
 - [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/) · 2026-12-11
 - [Gemini 眼镜国内怎么用：2026 年 12 月开售前查三件事](https://haiwanai.com/scenario/ai/gemini-glasses-cn/) · 2026-12-07
@@ -908,4 +909,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-17 17:57（UTC+8）· 最近提交 2026-12-17 18:20</sub>
+<sub>数据快照 2026-12-17 17:57（UTC+8）· 最近提交 2026-12-17 22:30</sub>
