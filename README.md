@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 14 篇：
+站内近 10 天新发布 15 篇：
+- [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
 - [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
 - [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
 - [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/) · 2026-12-18
 - [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
 - [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
-- [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/) · 2026-12-16
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-21** [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/)
 - **2026-12-20** [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/)
 - **2026-12-19** [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/)
 - **2026-12-18** [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-13** [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/)
 - **2026-12-12** [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/)
 - **2026-12-11** [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/)
-- **2026-12-11** [2026年云小狐机场测评：唯一的半年档单价最贵，押金还比年付入门档贵 9 元](https://haiwanai.com/review/云小狐/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（88 篇）
+## 📚 站内内容目录（89 篇）
 
 ### 机场深评（27 篇）
 
@@ -74,10 +74,10 @@
 - [2026年Now加速机场测评：同一个 100GB，20 元卖 4 台，25 元卖 8 台](https://haiwanai.com/review/now加速/) · 2026-11-18
 - [2026年KuLi云机场测评：29.9 元那一跳换了线路，92.8 元那一跳只换了价签](https://haiwanai.com/review/kuli云/) · 2026-11-18
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
+- [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
-- [2026 BoostNet测评：爆款200G半年付与400G季付是同一份1200GB，多收40元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（39 篇）
+### 任务攻略（40 篇）
 
 **AI 工具**（13）
 - [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
@@ -93,6 +93,13 @@
 - [OpenAI 新规 11 月 20 日生效：用中转接口的先做三件事](https://haiwanai.com/scenario/ai/openai-gateway-policy/) · 2026-11-19
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
+
+**跨境卖家**（5）
+- [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
+- [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
+- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
+- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
+- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
 **桌面端**（5）
 - [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
@@ -114,12 +121,6 @@
 - [Claude Design 12 月 14 日关站：设计稿怎么备份怎么搬](https://haiwanai.com/scenario/design/claude-design-move/) · 2026-12-08
 - [Nano Banana 2.1 国内怎么用：2026 年 11 月的三道关](https://haiwanai.com/scenario/design/nano-banana-2-1-cn/) · 2026-11-17
 - [Midjourney 国内怎么用：2026 年先解决这两步](https://haiwanai.com/scenario/design/midjourney-cn/) · 2026-11-17
-
-**跨境卖家**（4）
-- [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
-- [东盟自贸区3.0 怎么用：跨境卖家 2026 年 12 月先核对四处](https://haiwanai.com/scenario/seller/asean-fta3-rules/) · 2026-12-05
-- [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
-- [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
 **流媒体解锁**（2）
 - [两人一起看奈飞 4K，机场买一份还是各买一份？](https://haiwanai.com/scenario/streaming/netflix-4k-two-people-share-airport/) · 2026-11-30
@@ -914,4 +915,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-21 17:48（UTC+8）· 最近提交 2026-12-21 18:20</sub>
+<sub>数据快照 2026-12-21 17:48（UTC+8）· 最近提交 2026-12-21 22:30</sub>
