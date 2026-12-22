@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 13 篇：
+站内近 10 天新发布 14 篇：
+- [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
 - [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
 - [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
 - [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
 - [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/) · 2026-12-18
 - [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
-- [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-22** [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/)
 - **2026-12-21** [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/)
 - **2026-12-20** [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/)
 - **2026-12-19** [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-14** [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/)
 - **2026-12-13** [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/)
 - **2026-12-12** [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/)
-- **2026-12-11** [自建 GPT 停用后怎么用：12 月 11 日前先存三样东西（2026）](https://haiwanai.com/scenario/ai/gpts-retirement-cn/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（89 篇）
+## 📚 站内内容目录（90 篇）
 
 ### 机场深评（27 篇）
 
@@ -77,9 +77,10 @@
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 - [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 
-### 任务攻略（40 篇）
+### 任务攻略（41 篇）
 
-**AI 工具**（13）
+**AI 工具**（14）
+- [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
 - [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
 - [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
 - [GPT-6.3 Astra 国内怎么用：Plus 三关过完再开持久模式](https://haiwanai.com/scenario/ai/gpt-6-3-astra-cn/) · 2026-12-12
@@ -915,4 +916,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-22 17:56（UTC+8）· 最近提交 2026-12-22 18:20</sub>
+<sub>数据快照 2026-12-22 17:56（UTC+8）· 最近提交 2026-12-22 22:30</sub>
