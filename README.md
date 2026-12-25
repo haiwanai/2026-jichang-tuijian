@@ -1,6 +1,6 @@
 # 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（27 家，每日同步）
 
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--24-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-27%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-182%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-244%20%E5%AE%B6-ff5252)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--25-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-27%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-182%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-245%20%E5%AE%B6-ff5252)
 
 这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：27 家在营机场，182 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
 
@@ -13,21 +13,22 @@
 - [10 元以内](#cheap) · [10–20 元](#mid) · [20 元以上](#high) · [单 GB 最便宜](#value) · [跑路预警](#paolu)
 
 <a name="update"></a>
-## 📢 本期更新（2026-12-24）
+## 📢 本期更新（2026-12-25）
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 14 篇：
+站内近 10 天新发布 13 篇：
+- [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
 - [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/) · 2026-12-24
 - [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/) · 2026-12-23
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
 - [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
 - [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
-- [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-24** [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/)
 - **2026-12-24** [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/)
 - **2026-12-23** [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/)
 - **2026-12-22** [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/)
@@ -41,11 +42,10 @@
 - **2026-12-15** [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/)
 - **2026-12-15** [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/)
 - **2026-12-14** [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/)
-- **2026-12-14** [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（92 篇）
+## 📚 站内内容目录（93 篇）
 
 ### 机场深评（27 篇）
 
@@ -144,8 +144,9 @@
 **家长/学生机**（1）
 - [三口之家机场怎么选：100 元预算，三台设备怎么分](https://haiwanai.com/scenario/parent/family-three-budget-airport/) · 2026-11-18
 
-### 跑路预警与证据（22 篇）
+### 跑路预警与证据（23 篇）
 
+- [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
 - [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/) · 2026-12-16
 - [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/) · 2026-12-15
 - [全球云、灵龙云还能用吗？12 月 14 日 7 家异常机场实测](https://haiwanai.com/paolu/yichang-review-20261214/) · 2026-12-14
@@ -199,8 +200,8 @@
 | [KuLi云](https://haiwanlink.com/66?site=13hao) | 16.8 元 | 16.8 元 | 150GB | 0.112 | 5 | 在营 |
 | [扬帆云](https://haiwanlink.com/59?site=13hao) | 19.99 元 | 19.99 元 | 100 GB / 周期 | 0.200 | 12 | 在营 |
 | [SS-ID](https://haiwanlink.com/19?site=13hao) | 20 元 | 20 元 | 100 GB | 0.200 | 7 | 在营 |
-| [酷酷云](https://haiwanlink.com/17?site=13hao) | 20 元 | 20 元 | 100GB | 0.200 | 4 | 在营 |
 | [闪狐云](https://haiwanlink.com/15?site=13hao) | 20 元 | 20 元 | 120GB | 0.167 | 4 | 在营 |
+| [酷酷云](https://haiwanlink.com/17?site=13hao) | 20 元 | 20 元 | 100GB | 0.200 | 4 | 在营 |
 | [U1S1](https://haiwanlink.com/69?site=13hao) | 24.5 元 | 24.5 元 | 150GB | 0.163 | 7 | 在营 |
 | [百变小樱](https://haiwanlink.com/53?site=13hao) | 25 元 | 25 元 | 200 GB（重置） | 0.125 | 23 | 在营 |
 | [红杏云](https://haiwanlink.com/20?site=13hao) | 28.8 元 | 28.8 元 | 200 GB（可购买重置包） | 0.144 | 6 | 在营 |
@@ -582,31 +583,6 @@
 
 商家口径：流量每月账单日重置；IEPL专线加速；全球流媒体解锁；7×24小时技术支持；99.9%稳定运行保障。均为商家标注，本站未做商用测速。
 
-### 酷酷云 —— AI 工具支持：原生解锁 ChatGPT、Claud…
-
-| 项目 | 详情 |
-|:---|:---|
-| 最低月付 | 20 元（VIP-1 · 100GB） |
-| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
-| 单 GB 成本 | 0.200 元/GB（按最低档算） |
-| 大陆直连 | 是（商家标注） |
-| 标称带宽 | 1000Mbps |
-| 流媒体 / AI | 全面支持 Netflix / Hulu / HBO / Disney+ / Dazn 等主流平台，秒开4K，畅享8K 超高清观影体验 |
-| 套餐数量 | 4 档 |
-| 官网 | [前往](https://haiwanlink.com/17?site=13hao) |
-| 站内深评 | [完整测评](https://haiwanai.com/review/酷酷云/) |
-
-**酷酷云 全部套餐**（数据快照 2026-11-05）
-
-| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
-|:---|--:|:--|:---|--:|--:|:---|
-| VIP-1 | 20 元 | 月付 | 100GB | 20 元 | 0.200 元 | 不限制设备 |
-| VIP-2 | 40 元 | 月付 | 200GB | 40 元 | 0.200 元 | 不限制设备 |
-| VIP-3 | 90 元 | 月付 | 500GB | 90 元 | 0.180 元 | 不限制设备 |
-| VIP-4 | 160 元 | 月付 | 1000GB | 160 元 | 0.160 元 | 不限制设备 |
-
-商家口径：BGP三网专线、不限速不降速、所有节点x1倍率；解锁Netflix/Hulu/HBO/Disney+/Dazn及ChatGPT/Claude；Trojan协议；购买链接/checkout?id=3；购买链接/checkout?id=4。均为商家标注，本站未做商用测速。
-
 ### 闪狐云 —— BGP隧道中转，IPLC高速内网纯专线出口
 
 | 项目 | 详情 |
@@ -631,6 +607,31 @@
 | Premium Plan | 125 元 | 月付 | 1000GB | 125 元 | 0.125 元 | 不限设备/IP |
 
 商家口径：BGP中转+IPLC专线出口；trojan；解锁流媒体/AI；1000Mbps不限速。均为商家标注，本站未做商用测速。
+
+### 酷酷云 —— AI 工具支持：原生解锁 ChatGPT、Claud…
+
+| 项目 | 详情 |
+|:---|:---|
+| 最低月付 | 20 元（VIP-1 · 100GB） |
+| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
+| 单 GB 成本 | 0.200 元/GB（按最低档算） |
+| 大陆直连 | 是（商家标注） |
+| 标称带宽 | 1000Mbps |
+| 流媒体 / AI | 全面支持 Netflix / Hulu / HBO / Disney+ / Dazn 等主流平台，秒开4K，畅享8K 超高清观影体验 |
+| 套餐数量 | 4 档 |
+| 官网 | [前往](https://haiwanlink.com/17?site=13hao) |
+| 站内深评 | [完整测评](https://haiwanai.com/review/酷酷云/) |
+
+**酷酷云 全部套餐**（数据快照 2026-11-05）
+
+| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
+|:---|--:|:--|:---|--:|--:|:---|
+| VIP-1 | 20 元 | 月付 | 100GB | 20 元 | 0.200 元 | 不限制设备 |
+| VIP-2 | 40 元 | 月付 | 200GB | 40 元 | 0.200 元 | 不限制设备 |
+| VIP-3 | 90 元 | 月付 | 500GB | 90 元 | 0.180 元 | 不限制设备 |
+| VIP-4 | 160 元 | 月付 | 1000GB | 160 元 | 0.160 元 | 不限制设备 |
+
+商家口径：BGP三网专线、不限速不降速、所有节点x1倍率；解锁Netflix/Hulu/HBO/Disney+/Dazn及ChatGPT/Claude；Trojan协议；购买链接/checkout?id=3；购买链接/checkout?id=4。均为商家标注，本站未做商用测速。
 
 <a name="high"></a>
 ## 🏛️ 20 元以上（8 家）
@@ -885,7 +886,7 @@
 - **大象网络** 0.117 元/GB（35 元 / 300GB） · [官网](https://haiwanlink.com/33?site=13hao)
 
 <a name="paolu"></a>
-## ⚠️ 跑路 / 停服预警（在册 244 家）
+## ⚠️ 跑路 / 停服预警（在册 245 家）
 
 已确认停服 231 家。判据：本站监测显示不可用、官网长期打不开、节点集体失效、客服无响应，两类以上独立信号才算。
 
@@ -918,4 +919,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-24 17:59（UTC+8）· 最近提交 2026-12-24 22:30</sub>
+<sub>数据快照 2026-12-25 17:56（UTC+8）· 最近提交 2026-12-25 18:20</sub>
