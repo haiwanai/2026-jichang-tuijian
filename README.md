@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 13 篇：
+站内近 10 天新发布 14 篇：
+- [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
 - [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
 - [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/) · 2026-12-24
 - [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/) · 2026-12-23
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
 - [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
-- [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-25** [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/)
 - **2026-12-24** [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/)
 - **2026-12-24** [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/)
 - **2026-12-23** [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/)
@@ -41,11 +42,10 @@
 - **2026-12-16** [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/)
 - **2026-12-15** [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/)
 - **2026-12-15** [OuO、闪电鼠、墙裂VPN还能用吗？2026 年 12 月 15 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261215/)
-- **2026-12-14** [跨境支付通澳门版怎么用：大湾区卖家先核三件事（2026）](https://haiwanai.com/scenario/finance/payment-connect-macau/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（93 篇）
+## 📚 站内内容目录（94 篇）
 
 ### 机场深评（27 篇）
 
@@ -72,12 +72,12 @@
 - [2026年TAG机场测评：114 元档加一次 87 元重置，比 219 元的档还便宜](https://haiwanai.com/review/tag/) · 2026-11-18
 - [2026年SS-ID机场测评：新疆优化档 200G 卖 60 元，正好是同流量常规档的一倍](https://haiwanai.com/review/ss-id/) · 2026-11-18
 - [2026年Now加速机场测评：同一个 100GB，20 元卖 4 台，25 元卖 8 台](https://haiwanai.com/review/now加速/) · 2026-11-18
+- [2026年Nexitally机场测评：200G 档是道收费站，往上跳的那 300GB 只要 0.16 元一 G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 - [2026年KuLi云机场测评：29.9 元那一跳换了线路，92.8 元那一跳只换了价签](https://haiwanai.com/review/kuli云/) · 2026-11-18
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
-- [2026 Nexitally测评：200G档是收费站，往上的300GB只要0.16元/G](https://haiwanai.com/review/nexitally/) · 2026-11-18
 
-### 任务攻略（43 篇）
+### 任务攻略（44 篇）
 
 **AI 工具**（14）
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
@@ -95,7 +95,8 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
-**跨境卖家**（6）
+**跨境卖家**（7）
+- [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
 - [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/) · 2026-12-23
 - [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/) · 2026-12-21
 - [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/) · 2026-12-16
@@ -919,4 +920,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-25 17:56（UTC+8）· 最近提交 2026-12-25 18:20</sub>
+<sub>数据快照 2026-12-25 17:56（UTC+8）· 最近提交 2026-12-25 22:30</sub>
