@@ -1,8 +1,8 @@
-# 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（27 家，每日同步）
+# 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（28 家，每日同步）
 
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--26-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-27%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-182%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-245%20%E5%AE%B6-ff5252)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--27-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-28%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-191%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-246%20%E5%AE%B6-ff5252)
 
-这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：27 家在营机场，182 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
+这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：28 家在营机场，191 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
 
 > 🏠 主站：[推荐总表](https://haiwanai.com/tuijian/) · [机场筛选库](https://haiwanai.com/filter/) · [场景攻略](https://haiwanai.com/scenario/) · [跑路预警](https://haiwanai.com/paolu/) · [免费节点](https://haiwanai.com/free-node/)
 > ⚠️ 订阅链接等同账号密码。第一次买任何机场都先月付，别一上来就年付。
@@ -13,21 +13,22 @@
 - [10 元以内](#cheap) · [10–20 元](#mid) · [20 元以上](#high) · [单 GB 最便宜](#value) · [跑路预警](#paolu)
 
 <a name="update"></a>
-## 📢 本期更新（2026-12-26）
+## 📢 本期更新（2026-12-27）
 
-今日更新：无变动，价格与昨天一致。
+今日更新：新增 网际快车
 
-站内近 10 天新发布 14 篇：
+站内近 10 天新发布 13 篇：
+- [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
 - [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
 - [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/) · 2026-12-25
 - [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
 - [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
 - [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/) · 2026-12-24
-- [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/) · 2026-12-23
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-26** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/)
 - **2026-12-26** [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/)
 - **2026-12-25** [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/)
 - **2026-12-25** [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/)
@@ -41,11 +42,10 @@
 - **2026-12-18** [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/)
 - **2026-12-17** [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/)
 - **2026-12-16** [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/)
-- **2026-12-16** [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（96 篇）
+## 📚 站内内容目录（97 篇）
 
 ### 机场深评（27 篇）
 
@@ -146,8 +146,9 @@
 **家长/学生机**（1）
 - [三口之家机场怎么选：100 元预算，三台设备怎么分](https://haiwanai.com/scenario/parent/family-three-budget-airport/) · 2026-11-18
 
-### 跑路预警与证据（24 篇）
+### 跑路预警与证据（25 篇）
 
+- [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
 - [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/) · 2026-12-25
 - [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
 - [Nfcloud、CrossWall、暮光网络还能用吗？2026 年 12 月 16 日三家新异常实测](https://haiwanai.com/paolu/yichang-tracking-20261216/) · 2026-12-16
@@ -186,7 +187,7 @@
 | [KuLi云](https://haiwanlink.com/66?site=13hao) | 16.8 元 | 150GB | 是 | — | [测评](https://haiwanai.com/review/kuli云/) |
 
 <a name="all"></a>
-## 📊 全部机场速览（27 家）
+## 📊 全部机场速览（28 家）
 
 | 机场 | 最低月付 | 折合月价最低 | 最低档流量 | 单 GB | 套餐数 | 状态 |
 |:---|--:|--:|:---|--:|--:|:---|
@@ -197,23 +198,24 @@
 | [仙路湾](https://haiwanlink.com/34?site=13hao) | 10 元 | 10 元 | 50 GB | 0.200 | 8 | 在营 |
 | [夜煞云](https://haiwanlink.com/65?site=13hao) | 10 元 | 10 元 | 138GB | 0.072 | 5 | 在营 |
 | [山水云](https://haiwanlink.com/36?site=13hao) | 12 元 | 12 元 | 100GB，次月购买日重置 | 0.120 | 8 | 在营 |
-| [prprCloud](https://haiwanlink.com/68?site=13hao) | 15 元 | 15 元 | 120–1000GB（流量档用户自选可调，最低档120GB） | 0.015 | 1 | 在营 |
 | [Now加速](https://haiwanlink.com/31?site=13hao) | 15 元 | 15 元 | 50GB | 0.300 | 9 | 在营 |
 | [极速Cloud](https://haiwanlink.com/38?site=13hao) | 15 元 | 15 元 | 200GB | 0.075 | 11 | 在营 |
+| [prprCloud](https://haiwanlink.com/68?site=13hao) | 15 元 | 15 元 | 120–1000GB（流量档用户自选可调，最低档120GB） | 0.015 | 1 | 在营 |
 | [KuLi云](https://haiwanlink.com/66?site=13hao) | 16.8 元 | 16.8 元 | 150GB | 0.112 | 5 | 在营 |
 | [扬帆云](https://haiwanlink.com/59?site=13hao) | 19.99 元 | 19.99 元 | 100 GB / 周期 | 0.200 | 12 | 在营 |
-| [闪狐云](https://haiwanlink.com/15?site=13hao) | 20 元 | 20 元 | 120GB | 0.167 | 4 | 在营 |
 | [SS-ID](https://haiwanlink.com/19?site=13hao) | 20 元 | 20 元 | 100 GB | 0.200 | 7 | 在营 |
 | [酷酷云](https://haiwanlink.com/17?site=13hao) | 20 元 | 20 元 | 100GB | 0.200 | 4 | 在营 |
+| [闪狐云](https://haiwanlink.com/15?site=13hao) | 20 元 | 20 元 | 120GB | 0.167 | 4 | 在营 |
 | [U1S1](https://haiwanlink.com/69?site=13hao) | 24.5 元 | 24.5 元 | 150GB | 0.163 | 7 | 在营 |
 | [百变小樱](https://haiwanlink.com/53?site=13hao) | 25 元 | 25 元 | 200 GB（重置） | 0.125 | 23 | 在营 |
+| [网际快车](https://haiwanlink.com/71?site=13hao) | 28 元 | 28 元 | 1800GB（每日上限60GB） | 0.016 | 9 | 在营 |
 | [红杏云](https://haiwanlink.com/20?site=13hao) | 28.8 元 | 28.8 元 | 200 GB（可购买重置包） | 0.144 | 6 | 在营 |
 | [CyberGuard](https://haiwanlink.com/12?site=13hao) | 32 元 | 32 元 | 350GB（6月限时升级700GB） | 0.091 | 7 | 在营 |
 | [大象网络](https://haiwanlink.com/33?site=13hao) | 35 元 | 35 元 | 300GB | 0.117 | 4 | 在营 |
 | [悠兔](https://haiwanlink.com/13?site=13hao) | 39 元 | 39 元 | 150GB | 0.260 | 7 | 在营 |
 | [Nexitally](https://haiwanlink.com/58?site=13hao) | 74.55 元 | 74.55 元 | 200GB/31天 | 0.373 | 8 | 在营 |
-| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [BoostNet](https://haiwanlink.com/21?site=13hao) | — | — | 20GB | — | 5 | 在营 |
+| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [一枝红杏](https://haiwanlink.com/16?site=13hao) | — | — | 100GB | — | 2 | 在营 |
 | [wgetcloud](https://haiwanlink.com/55?site=13hao) | — | — | 230GB（30天重置，季付档显示）；月付160GB、年付280GB | — | 3 | 在营 |
 | [TAG](https://haiwanlink.com/54?site=13hao) | 114 元 | 114 元 | 500 GB（重置） | 0.228 | 6 | 在营 |
@@ -442,28 +444,6 @@
 
 商家口径：专线+家宽不限速，1Gbps突发，解锁AI/流媒体，20+节点；专线+家宽不限速，2Gbps突发，解锁AI/流媒体，20+节点；专线+家宽不限速，3Gbps突发，20+节点，解锁AI流媒体；不限时流量包，专线家宽不限速3Gbps，解锁AI流媒体。均为商家标注，本站未做商用测速。
 
-### prprCloud —— 15 元 / 120–1000GB（流量档用户自选可调，最低档120GB） 档起
-
-| 项目 | 详情 |
-|:---|:---|
-| 最低月付 | 15 元（Aurora Access · 120–1000GB（流量档用户自选可调，最低档120GB）） |
-| 折合月价最低 | 15 元（年付/一次性摊平后，看单 GB 更准） |
-| 单 GB 成本 | 0.015 元/GB（按最低档算） |
-| 大陆直连 | 是（商家标注） |
-| 标称带宽 | 未标注 |
-| 流媒体 / AI | 广泛地区流媒体访问解锁 |
-| 套餐数量 | 1 档 |
-| 官网 | [前往](https://haiwanlink.com/68?site=13hao) |
-| 站内深评 | [完整测评](https://haiwanai.com/review/prprcloud/) |
-
-**prprCloud 全部套餐**（数据快照 2026-11-22）
-
-| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
-|:---|--:|:--|:---|--:|--:|:---|
-| Aurora Access | 15 元 | 按月计费，流量档每月可自行调整 | 120–1000GB（流量档用户自选可调，最低档120GB） | 15 元 | 0.015 元 | 不限 |
-
-商家口径：速度不限；2+运营商接入、20+边缘网络；流媒体解锁；不适用SLA保障；仅限账户本人使用。均为商家标注，本站未做商用测速。
-
 ### Now加速 —— 香港（有家宽）、台湾（有家宽）、韩国（有家宽）、日本…（长周期单价更贵）
 
 | 项目 | 详情 |
@@ -526,6 +506,28 @@
 
 商家口径：仅限新人购买；不可续费；流媒体全解锁；可选季付/半年/年付；原生IP。均为商家标注，本站未做商用测速。
 
+### prprCloud —— 15 元 / 120–1000GB（流量档用户自选可调，最低档120GB） 档起
+
+| 项目 | 详情 |
+|:---|:---|
+| 最低月付 | 15 元（Aurora Access · 120–1000GB（流量档用户自选可调，最低档120GB）） |
+| 折合月价最低 | 15 元（年付/一次性摊平后，看单 GB 更准） |
+| 单 GB 成本 | 0.015 元/GB（按最低档算） |
+| 大陆直连 | 是（商家标注） |
+| 标称带宽 | 未标注 |
+| 流媒体 / AI | 广泛地区流媒体访问解锁 |
+| 套餐数量 | 1 档 |
+| 官网 | [前往](https://haiwanlink.com/68?site=13hao) |
+| 站内深评 | [完整测评](https://haiwanai.com/review/prprcloud/) |
+
+**prprCloud 全部套餐**（数据快照 2026-11-22）
+
+| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
+|:---|--:|:--|:---|--:|--:|:---|
+| Aurora Access | 15 元 | 按月计费，流量档每月可自行调整 | 120–1000GB（流量档用户自选可调，最低档120GB） | 15 元 | 0.015 元 | 不限 |
+
+商家口径：速度不限；2+运营商接入、20+边缘网络；流媒体解锁；不适用SLA保障；仅限账户本人使用。均为商家标注，本站未做商用测速。
+
 ### 扬帆云 —— 19.99 元 / 100 GB / 周期 档起（长周期单价更贵）
 
 | 项目 | 详情 |
@@ -557,31 +559,6 @@
 | 旗舰版 · 不限时 | 533 元 | 一次买断，永久有效 | 1.2 TB · 用完为止 | — | — | 8 设备 |
 
 商家口径：200 Mbps，全球节点，标准节点适合轻度使用；300 Mbps，全球节点，标准节点适合日常使用；页面标注“推荐”；500 Mbps，全球节点，部分 IEPL 专线，适合游戏/高清流媒体；2 Gbps，全球节点，全 IEPL 专线，适合专业游戏/跨境办公。均为商家标注，本站未做商用测速。
-
-### 闪狐云 —— BGP隧道中转，IPLC高速内网纯专线出口
-
-| 项目 | 详情 |
-|:---|:---|
-| 最低月付 | 20 元（Basic Plan · 120GB） |
-| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
-| 单 GB 成本 | 0.167 元/GB（按最低档算） |
-| 大陆直连 | 是（商家标注） |
-| 标称带宽 | 1000Mbps速率，晚高峰不限速 |
-| 流媒体 / AI | 解锁全球流媒体、AI工具 |
-| 套餐数量 | 4 档 |
-| 官网 | [前往](https://haiwanlink.com/15?site=13hao) |
-| 站内深评 | [完整测评](https://haiwanai.com/review/闪狐云/) |
-
-**闪狐云 全部套餐**（数据快照 2026-11-12）
-
-| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
-|:---|--:|:--|:---|--:|--:|:---|
-| Basic Plan | 20 元 | 月付 | 120GB | 20 元 | 0.167 元 | 不限设备/IP |
-| Standard Plan | 40 元 | 月付 | 240GB | 40 元 | 0.167 元 | 不限设备/IP |
-| Advanced Plan | 72 元 | 月付 | 500GB | 72 元 | 0.144 元 | 不限设备/IP |
-| Premium Plan | 125 元 | 月付 | 1000GB | 125 元 | 0.125 元 | 不限设备/IP |
-
-商家口径：BGP中转+IPLC专线出口；trojan；解锁流媒体/AI；1000Mbps不限速。均为商家标注，本站未做商用测速。
 
 ### SS-ID —— IEPL专线加速，告别卡顿延迟
 
@@ -636,8 +613,33 @@
 
 商家口径：BGP三网专线、不限速不降速、所有节点x1倍率；解锁Netflix/Hulu/HBO/Disney+/Dazn及ChatGPT/Claude；Trojan协议；购买链接/checkout?id=3；购买链接/checkout?id=4。均为商家标注，本站未做商用测速。
 
+### 闪狐云 —— BGP隧道中转，IPLC高速内网纯专线出口
+
+| 项目 | 详情 |
+|:---|:---|
+| 最低月付 | 20 元（Basic Plan · 120GB） |
+| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
+| 单 GB 成本 | 0.167 元/GB（按最低档算） |
+| 大陆直连 | 是（商家标注） |
+| 标称带宽 | 1000Mbps速率，晚高峰不限速 |
+| 流媒体 / AI | 解锁全球流媒体、AI工具 |
+| 套餐数量 | 4 档 |
+| 官网 | [前往](https://haiwanlink.com/15?site=13hao) |
+| 站内深评 | [完整测评](https://haiwanai.com/review/闪狐云/) |
+
+**闪狐云 全部套餐**（数据快照 2026-11-12）
+
+| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
+|:---|--:|:--|:---|--:|--:|:---|
+| Basic Plan | 20 元 | 月付 | 120GB | 20 元 | 0.167 元 | 不限设备/IP |
+| Standard Plan | 40 元 | 月付 | 240GB | 40 元 | 0.167 元 | 不限设备/IP |
+| Advanced Plan | 72 元 | 月付 | 500GB | 72 元 | 0.144 元 | 不限设备/IP |
+| Premium Plan | 125 元 | 月付 | 1000GB | 125 元 | 0.125 元 | 不限设备/IP |
+
+商家口径：BGP中转+IPLC专线出口；trojan；解锁流媒体/AI；1000Mbps不限速。均为商家标注，本站未做商用测速。
+
 <a name="high"></a>
-## 🏛️ 20 元以上（8 家）
+## 🏛️ 20 元以上（9 家）
 
 ### U1S1 —— 主打高性价比 IPLC/IEPL 专线的实用派机场，…（长周期单价更贵）
 
@@ -710,6 +712,35 @@
 | Pro-银河版3年 | 5588 元 | 1095天（三年付） | 2000 GB（重置） | 465.67 元 | 2.794 元 | 15 |
 
 商家口径：300Mbps端口；AnyTLS协议；华为云腾讯云BGP专线；解锁奈飞/迪士尼；700Mbps端口。均为商家标注，本站未做商用测速。
+
+### 网际快车 —— 28 元 / 1800GB（每日上限60GB） 档起（长周期单价更贵）
+
+| 项目 | 详情 |
+|:---|:---|
+| 最低月付 | 28 元（包月套餐 · 1800GB（每日上限60GB）） |
+| 折合月价最低 | 16.5 元（年付/一次性摊平后，看单 GB 更准） |
+| 单 GB 成本 | 0.016 元/GB（按最低档算） |
+| 大陆直连 | 是（商家标注） |
+| 标称带宽 | 未标注 |
+| 套餐数量 | 9 档 |
+| 官网 | [前往](https://haiwanlink.com/71?site=13hao) |
+| 站内深评 | 待补 |
+
+**网际快车 全部套餐**（数据快照 2026-12-18）
+
+| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
+|:---|--:|:--|:---|--:|--:|:---|
+| 包月套餐 | 28 元 | 30天 | 1800GB（每日上限60GB） | 28 元 | 0.016 元 | 不限 |
+| 包季套餐 | 68 元 | 90天 | 5400GB（每日上限60GB） | 22.67 元 | 0.013 元 | 不限 |
+| 包年套餐 | 198 元 | 365天 | 21900GB（每日上限60GB） | 16.5 元 | 0.009 元 | 不限 |
+| 试用套餐-不限时间 | 6.8 元 | 永久（不限时间） | 20GB | — | 0.340 元 | 不限 |
+| 标准套餐-不限时间 | 24 元 | 永久（不限时间） | 100GB | — | 0.240 元 | 不限 |
+| 优选套餐-不限时间 | 44 元 | 永久（不限时间） | 200GB | — | 0.220 元 | 不限 |
+| 高级套餐-不限时间 | 78 元 | 永久（不限时间） | 380GB | — | 0.205 元 | 不限 |
+| 大神套餐-不限时间 | 198 元 | 永久（不限时间） | 1000GB | — | 0.198 元 | 不限 |
+| 至尊套餐-不限时间 | 368 元 | 永久（不限时间） | 1980GB | — | 0.186 元 | 不限 |
+
+商家口径：日享套餐每日额度凌晨重置；不限设备；4K视频秒开；永久流量包用完为止。均为商家标注，本站未做商用测速。
 
 ### 红杏云 —— IEPL—专线传输
 
@@ -880,16 +911,16 @@
 算法：最低档月付 ÷ 该档流量。只适合同价位比价——同样 0.05 元/GB，专线和中转的晚高峰是两个世界。
 
 - **prprCloud** 0.015 元/GB（15 元 / 120–1000GB（流量档用户自选可调，最低档120GB）） · [官网](https://haiwanlink.com/68?site=13hao)
+- **网际快车** 0.016 元/GB（28 元 / 1800GB（每日上限60GB）） · [官网](https://haiwanlink.com/71?site=13hao)
 - **瑶瑶领先** 0.026 元/GB（9.9 元 / 384 GB） · [官网](https://haiwanlink.com/18?site=13hao)
 - **秒秒云** 0.070 元/GB（9 元 / 128GB） · [官网](https://haiwanlink.com/37?site=13hao)
 - **夜煞云** 0.072 元/GB（10 元 / 138GB） · [官网](https://haiwanlink.com/65?site=13hao)
 - **极速Cloud** 0.075 元/GB（15 元 / 200GB） · [官网](https://haiwanlink.com/38?site=13hao)
 - **CyberGuard** 0.091 元/GB（32 元 / 350GB（6月限时升级700GB）） · [官网](https://haiwanlink.com/12?site=13hao)
 - **KuLi云** 0.112 元/GB（16.8 元 / 150GB） · [官网](https://haiwanlink.com/66?site=13hao)
-- **大象网络** 0.117 元/GB（35 元 / 300GB） · [官网](https://haiwanlink.com/33?site=13hao)
 
 <a name="paolu"></a>
-## ⚠️ 跑路 / 停服预警（在册 245 家）
+## ⚠️ 跑路 / 停服预警（在册 246 家）
 
 已确认停服 231 家。判据：本站监测显示不可用、官网长期打不开、节点集体失效、客服无响应，两类以上独立信号才算。
 
@@ -922,4 +953,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-26 17:56（UTC+8）· 最近提交 2026-12-26 22:30</sub>
+<sub>数据快照 2026-12-27 17:57（UTC+8）· 最近提交 2026-12-27 18:20</sub>
