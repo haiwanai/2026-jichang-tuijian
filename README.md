@@ -15,19 +15,21 @@
 <a name="update"></a>
 ## 📢 本期更新（2026-12-27）
 
-今日更新：新增 网际快车
+今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 13 篇：
+站内近 10 天新发布 15 篇：
+- [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
+- [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/) · 2026-12-27
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
 - [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
 - [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/) · 2026-12-25
 - [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
-- [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
-- [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/) · 2026-12-24
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-27** [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/)
+- **2026-12-27** [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/)
 - **2026-12-26** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/)
 - **2026-12-26** [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/)
 - **2026-12-25** [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/)
@@ -40,15 +42,14 @@
 - **2026-12-20** [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/)
 - **2026-12-19** [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/)
 - **2026-12-18** [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/)
-- **2026-12-17** [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/)
-- **2026-12-16** [速卖通英国英标插头管控生效：卖家三类报告怎么查（2026）](https://haiwanai.com/scenario/seller/aliexpress-uk-plug/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（97 篇）
+## 📚 站内内容目录（99 篇）
 
-### 机场深评（27 篇）
+### 机场深评（28 篇）
 
+- [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/) · 2026-12-27
 - [2026年云小狐机场测评：唯一的半年档单价最贵，押金还比年付入门档贵 9 元](https://haiwanai.com/review/云小狐/) · 2026-12-11
 - [2026年U1S1机场测评：168 元的不限时包，比 148.5 元的 1.5TB 月付还贵](https://haiwanai.com/review/u1s1/) · 2026-12-10
 - [2026年prprCloud机场测评：它只标了一个刻度价，而那个价正好是全池中位线](https://haiwanai.com/review/prprcloud/) · 2026-11-29
@@ -77,7 +78,7 @@
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（45 篇）
+### 任务攻略（46 篇）
 
 **AI 工具**（14）
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
@@ -95,7 +96,8 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
-**跨境卖家**（8）
+**跨境卖家**（9）
+- [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
 - [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
 - [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
 - [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/) · 2026-12-23
@@ -724,7 +726,7 @@
 | 标称带宽 | 未标注 |
 | 套餐数量 | 9 档 |
 | 官网 | [前往](https://haiwanlink.com/71?site=13hao) |
-| 站内深评 | 待补 |
+| 站内深评 | [完整测评](https://haiwanai.com/review/网际快车/) |
 
 **网际快车 全部套餐**（数据快照 2026-12-18）
 
@@ -953,4 +955,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-27 17:57（UTC+8）· 最近提交 2026-12-27 18:20</sub>
+<sub>数据快照 2026-12-27 17:57（UTC+8）· 最近提交 2026-12-27 22:30</sub>
