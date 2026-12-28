@@ -1,6 +1,6 @@
 # 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（28 家，每日同步）
 
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--27-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-28%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-191%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-246%20%E5%AE%B6-ff5252)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--28-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-28%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-191%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-246%20%E5%AE%B6-ff5252)
 
 这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：28 家在营机场，191 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
 
@@ -13,21 +13,22 @@
 - [10 元以内](#cheap) · [10–20 元](#mid) · [20 元以上](#high) · [单 GB 最便宜](#value) · [跑路预警](#paolu)
 
 <a name="update"></a>
-## 📢 本期更新（2026-12-27）
+## 📢 本期更新（2026-12-28）
 
 今日更新：无变动，价格与昨天一致。
 
 站内近 10 天新发布 15 篇：
+- [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/) · 2026-12-27
 - [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
 - [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/) · 2026-12-27
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
 - [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
 - [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/) · 2026-12-25
-- [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/) · 2026-12-25
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-27** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/)
 - **2026-12-27** [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/)
 - **2026-12-27** [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/)
 - **2026-12-26** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/)
@@ -41,11 +42,10 @@
 - **2026-12-21** [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/)
 - **2026-12-20** [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/)
 - **2026-12-19** [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/)
-- **2026-12-18** [Suno Spin 国内怎么用：手机 App 实时改歌先查三处（2026）](https://haiwanai.com/scenario/music/suno-spin-cn/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（99 篇）
+## 📚 站内内容目录（100 篇）
 
 ### 机场深评（28 篇）
 
@@ -148,8 +148,9 @@
 **家长/学生机**（1）
 - [三口之家机场怎么选：100 元预算，三台设备怎么分](https://haiwanai.com/scenario/parent/family-three-budget-airport/) · 2026-11-18
 
-### 跑路预警与证据（25 篇）
+### 跑路预警与证据（26 篇）
 
+- [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/) · 2026-12-27
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
 - [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/) · 2026-12-25
 - [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/) · 2026-12-24
@@ -217,8 +218,8 @@
 | [悠兔](https://haiwanlink.com/13?site=13hao) | 39 元 | 39 元 | 150GB | 0.260 | 7 | 在营 |
 | [Nexitally](https://haiwanlink.com/58?site=13hao) | 74.55 元 | 74.55 元 | 200GB/31天 | 0.373 | 8 | 在营 |
 | [BoostNet](https://haiwanlink.com/21?site=13hao) | — | — | 20GB | — | 5 | 在营 |
-| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [一枝红杏](https://haiwanlink.com/16?site=13hao) | — | — | 100GB | — | 2 | 在营 |
+| [云小狐](https://haiwanlink.com/70?site=13hao) | — | — | 100 GB 流量 | — | 4 | 在营 |
 | [wgetcloud](https://haiwanlink.com/55?site=13hao) | — | — | 230GB（30天重置，季付档显示）；月付160GB、年付280GB | — | 3 | 在营 |
 | [TAG](https://haiwanlink.com/54?site=13hao) | 114 元 | 114 元 | 500 GB（重置） | 0.228 | 6 | 在营 |
 
@@ -955,4 +956,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-27 17:57（UTC+8）· 最近提交 2026-12-27 22:30</sub>
+<sub>数据快照 2026-12-28 17:54（UTC+8）· 最近提交 2026-12-28 18:20</sub>
