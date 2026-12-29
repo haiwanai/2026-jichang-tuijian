@@ -1,6 +1,6 @@
 # 2026 机场推荐清单｜套餐 · 线路 · 单 GB 成本 · 跑路预警（28 家，每日同步）
 
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--28-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-28%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-191%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-246%20%E5%AE%B6-ff5252)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--29-00e676) ![收录](https://img.shields.io/badge/%E6%94%B6%E5%BD%95-28%20%E5%AE%B6-00b0ff) ![套餐](https://img.shields.io/badge/%E5%A5%97%E9%A4%90-191%20%E6%A1%A3-fbbf24) ![预警](https://img.shields.io/badge/%E8%B7%91%E8%B7%AF%E9%A2%84%E8%AD%A6-246%20%E5%AE%B6-ff5252)
 
 这是 [海湾情报局 haiwanai.com](https://haiwanai.com/tuijian/) 机场库的 GitHub 镜像：28 家在营机场，191 档套餐逐个列出价格、周期、流量和折合单价，每条都能在机场官网核对。我们不做测速造假，商家没写的一律标「未标注」。
 
@@ -13,11 +13,11 @@
 - [10 元以内](#cheap) · [10–20 元](#mid) · [20 元以上](#high) · [单 GB 最便宜](#value) · [跑路预警](#paolu)
 
 <a name="update"></a>
-## 📢 本期更新（2026-12-28）
+## 📢 本期更新（2026-12-29）
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 15 篇：
 - [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/) · 2026-12-28
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/) · 2026-12-27
 - [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
@@ -207,9 +207,9 @@
 | [prprCloud](https://haiwanlink.com/68?site=13hao) | 15 元 | 15 元 | 120–1000GB（流量档用户自选可调，最低档120GB） | 0.015 | 1 | 在营 |
 | [KuLi云](https://haiwanlink.com/66?site=13hao) | 16.8 元 | 16.8 元 | 150GB | 0.112 | 5 | 在营 |
 | [扬帆云](https://haiwanlink.com/59?site=13hao) | 19.99 元 | 19.99 元 | 100 GB / 周期 | 0.200 | 12 | 在营 |
+| [闪狐云](https://haiwanlink.com/15?site=13hao) | 20 元 | 20 元 | 120GB | 0.167 | 4 | 在营 |
 | [SS-ID](https://haiwanlink.com/19?site=13hao) | 20 元 | 20 元 | 100 GB | 0.200 | 7 | 在营 |
 | [酷酷云](https://haiwanlink.com/17?site=13hao) | 20 元 | 20 元 | 100GB | 0.200 | 4 | 在营 |
-| [闪狐云](https://haiwanlink.com/15?site=13hao) | 20 元 | 20 元 | 120GB | 0.167 | 4 | 在营 |
 | [U1S1](https://haiwanlink.com/69?site=13hao) | 24.5 元 | 24.5 元 | 150GB | 0.163 | 7 | 在营 |
 | [百变小樱](https://haiwanlink.com/53?site=13hao) | 25 元 | 25 元 | 200 GB（重置） | 0.125 | 23 | 在营 |
 | [网际快车](https://haiwanlink.com/71?site=13hao) | 28 元 | 28 元 | 1800GB（每日上限60GB） | 0.016 | 9 | 在营 |
@@ -564,6 +564,31 @@
 
 商家口径：200 Mbps，全球节点，标准节点适合轻度使用；300 Mbps，全球节点，标准节点适合日常使用；页面标注“推荐”；500 Mbps，全球节点，部分 IEPL 专线，适合游戏/高清流媒体；2 Gbps，全球节点，全 IEPL 专线，适合专业游戏/跨境办公。均为商家标注，本站未做商用测速。
 
+### 闪狐云 —— BGP隧道中转，IPLC高速内网纯专线出口
+
+| 项目 | 详情 |
+|:---|:---|
+| 最低月付 | 20 元（Basic Plan · 120GB） |
+| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
+| 单 GB 成本 | 0.167 元/GB（按最低档算） |
+| 大陆直连 | 是（商家标注） |
+| 标称带宽 | 1000Mbps速率，晚高峰不限速 |
+| 流媒体 / AI | 解锁全球流媒体、AI工具 |
+| 套餐数量 | 4 档 |
+| 官网 | [前往](https://haiwanlink.com/15?site=13hao) |
+| 站内深评 | [完整测评](https://haiwanai.com/review/闪狐云/) |
+
+**闪狐云 全部套餐**（数据快照 2026-11-12）
+
+| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
+|:---|--:|:--|:---|--:|--:|:---|
+| Basic Plan | 20 元 | 月付 | 120GB | 20 元 | 0.167 元 | 不限设备/IP |
+| Standard Plan | 40 元 | 月付 | 240GB | 40 元 | 0.167 元 | 不限设备/IP |
+| Advanced Plan | 72 元 | 月付 | 500GB | 72 元 | 0.144 元 | 不限设备/IP |
+| Premium Plan | 125 元 | 月付 | 1000GB | 125 元 | 0.125 元 | 不限设备/IP |
+
+商家口径：BGP中转+IPLC专线出口；trojan；解锁流媒体/AI；1000Mbps不限速。均为商家标注，本站未做商用测速。
+
 ### SS-ID —— IEPL专线加速，告别卡顿延迟
 
 | 项目 | 详情 |
@@ -616,31 +641,6 @@
 | VIP-4 | 160 元 | 月付 | 1000GB | 160 元 | 0.160 元 | 不限制设备 |
 
 商家口径：BGP三网专线、不限速不降速、所有节点x1倍率；解锁Netflix/Hulu/HBO/Disney+/Dazn及ChatGPT/Claude；Trojan协议；购买链接/checkout?id=3；购买链接/checkout?id=4。均为商家标注，本站未做商用测速。
-
-### 闪狐云 —— BGP隧道中转，IPLC高速内网纯专线出口
-
-| 项目 | 详情 |
-|:---|:---|
-| 最低月付 | 20 元（Basic Plan · 120GB） |
-| 折合月价最低 | 20 元（年付/一次性摊平后，看单 GB 更准） |
-| 单 GB 成本 | 0.167 元/GB（按最低档算） |
-| 大陆直连 | 是（商家标注） |
-| 标称带宽 | 1000Mbps速率，晚高峰不限速 |
-| 流媒体 / AI | 解锁全球流媒体、AI工具 |
-| 套餐数量 | 4 档 |
-| 官网 | [前往](https://haiwanlink.com/15?site=13hao) |
-| 站内深评 | [完整测评](https://haiwanai.com/review/闪狐云/) |
-
-**闪狐云 全部套餐**（数据快照 2026-11-12）
-
-| 套餐 | 价格 | 周期 | 流量 | 折合月价 | 单 GB | 客户端数 |
-|:---|--:|:--|:---|--:|--:|:---|
-| Basic Plan | 20 元 | 月付 | 120GB | 20 元 | 0.167 元 | 不限设备/IP |
-| Standard Plan | 40 元 | 月付 | 240GB | 40 元 | 0.167 元 | 不限设备/IP |
-| Advanced Plan | 72 元 | 月付 | 500GB | 72 元 | 0.144 元 | 不限设备/IP |
-| Premium Plan | 125 元 | 月付 | 1000GB | 125 元 | 0.125 元 | 不限设备/IP |
-
-商家口径：BGP中转+IPLC专线出口；trojan；解锁流媒体/AI；1000Mbps不限速。均为商家标注，本站未做商用测速。
 
 <a name="high"></a>
 ## 🏛️ 20 元以上（9 家）
@@ -957,4 +957,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-28 17:54（UTC+8）· 最近提交 2026-12-28 22:30</sub>
+<sub>数据快照 2026-12-29 17:59（UTC+8）· 最近提交 2026-12-29 18:20</sub>
