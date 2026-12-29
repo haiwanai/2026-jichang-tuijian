@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 15 篇：
+站内近 10 天新发布 16 篇：
+- [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/) · 2026-12-29
 - [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/) · 2026-12-28
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/) · 2026-12-27
 - [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
 - [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/) · 2026-12-27
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/) · 2026-12-26
-- [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-29** [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/)
 - **2026-12-28** [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/)
 - **2026-12-27** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/)
 - **2026-12-27** [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/)
@@ -41,11 +42,10 @@
 - **2026-12-23** [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/)
 - **2026-12-22** [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/)
 - **2026-12-21** [TikTok Shop AHR 扣分新规：1 月 4 日前先查三处（2026）](https://haiwanai.com/scenario/seller/tiktok-shop-ahr-rules/)
-- **2026-12-20** [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（101 篇）
+## 📚 站内内容目录（102 篇）
 
 ### 机场深评（28 篇）
 
@@ -78,7 +78,7 @@
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（47 篇）
+### 任务攻略（48 篇）
 
 **AI 工具**（14）
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
@@ -108,19 +108,20 @@
 - [跨境卖家注册香港公司：12 月 1 日起个人境外投资备案怎么办](https://haiwanai.com/scenario/seller/hk-company-odi-filing/) · 2026-12-01
 - [欧盟小包 2 欧元处理费：跨境电商重算三笔账](https://haiwanai.com/scenario/seller/eu-parcel-fee-2eur/) · 2026-11-27
 
+**开发部署**（6）
+- [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/) · 2026-12-29
+- [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
+- [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
+- [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
+- [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
+- [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
+
 **桌面端**（5）
 - [Skydive Windows 版怎么开：1 月 2 日前免费 1 小时先查三处（2026）](https://haiwanai.com/scenario/desktop/skydive-windows-cn/) · 2026-12-20
 - [Skydive 国内怎么用：Mac 版 ChatGPT 先过三关（2026）](https://haiwanai.com/scenario/desktop/skydive-cn/) · 2026-12-15
 - [Win11 Copilot 免费开 GPT-5.1 深度思考：国内怎么用](https://haiwanai.com/scenario/desktop/win11-copilot-gpt51/) · 2026-11-30
 - [Claude Artifacts 装成桌面应用：国内三步装上（2026）](https://haiwanai.com/scenario/desktop/claude-artifacts-desktop/) · 2026-11-28
 - [Mac 版 Gemini 电脑操控：国内怎么用，先备三样](https://haiwanai.com/scenario/desktop/gemini-mac-computer-use/) · 2026-11-20
-
-**开发部署**（5）
-- [Gemini 4 Argon 12 月 15 日下线：API 用户先改模型名再重算预算](https://haiwanai.com/scenario/dev/gemini-4-argon-carbon/) · 2026-12-13
-- [GPT-5.6 Sol 12 月 23 日下线：ChatGPT 和 Codex 怎么换模型](https://haiwanai.com/scenario/dev/gpt-5-6-sol-retire/) · 2026-12-06
-- [Claude Sonnet 4.5 停用：11 月 30 日前怎么改三处](https://haiwanai.com/scenario/dev/claude-sonnet-45-retire/) · 2026-11-29
-- [Claude Ship 国内怎么用：团队开通先设两道上限](https://haiwanai.com/scenario/dev/claude-ship-setup/) · 2026-11-24
-- [混元 Hy4 开源权重怎么下：2026 年三个版本别下错](https://haiwanai.com/scenario/dev/hunyuan-hy4-weights/) · 2026-11-22
 
 **设计出图**（5）
 - [Midjourney V9 国内怎么用：2026 年 12 月先查入口与线路](https://haiwanai.com/scenario/design/midjourney-v9-cn/) · 2026-12-10
@@ -957,4 +958,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-29 17:59（UTC+8）· 最近提交 2026-12-29 18:20</sub>
+<sub>数据快照 2026-12-29 17:59（UTC+8）· 最近提交 2026-12-29 22:30</sub>
