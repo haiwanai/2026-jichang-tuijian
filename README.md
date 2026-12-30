@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 16 篇：
+站内近 10 天新发布 17 篇：
+- [TikTok Shop 越南代扣 1% 企业所得税：每单扣多少、怎么算三笔（2026）](https://haiwanai.com/scenario/seller/tiktok-vn-cit-1pct/) · 2026-12-30
 - [帆桥机场（fanqiao.net）跑路了吗？2026 年 12 月 29 日实测：一条反馈说移动线路超时、20.90 元退款被拒，官网和节点状态页仍正常](https://haiwanai.com/paolu/yichang-tracking-20261229/) · 2026-12-29
 - [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/) · 2026-12-29
 - [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/) · 2026-12-28
 - [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 27 日实测：两天内第二条独立反馈，本站升入高危](https://haiwanai.com/paolu/yichang-tracking-20261227/) · 2026-12-27
 - [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
-- [2026年网际快车机场测评：21900GB 是 60GB 乘 365 天，买的是水龙头不是月流量](https://haiwanai.com/review/网际快车/) · 2026-12-27
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2026-12-30** [TikTok Shop 越南代扣 1% 企业所得税：每单扣多少、怎么算三笔（2026）](https://haiwanai.com/scenario/seller/tiktok-vn-cit-1pct/)
 - **2026-12-29** [帆桥机场（fanqiao.net）跑路了吗？2026 年 12 月 29 日实测：一条反馈说移动线路超时、20.90 元退款被拒，官网和节点状态页仍正常](https://haiwanai.com/paolu/yichang-tracking-20261229/)
 - **2026-12-29** [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/)
 - **2026-12-28** [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/)
@@ -41,11 +42,10 @@
 - **2026-12-24** [星岛梦、BoostNet还能用吗？2026 年 12 月 24 日两家异常实测](https://haiwanai.com/paolu/yichang-tracking-20261224/)
 - **2026-12-24** [ChatGPT 声音生成国内怎么用：做视频配乐先查三处（2026）](https://haiwanai.com/scenario/music/chatgpt-sound-cn/)
 - **2026-12-23** [亚马逊西班牙站只认 VIES 税号：12 月 24 日前先查三处（2026）](https://haiwanai.com/scenario/seller/amazon-es-vies/)
-- **2026-12-22** [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（103 篇）
+## 📚 站内内容目录（104 篇）
 
 ### 机场深评（28 篇）
 
@@ -78,7 +78,7 @@
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（48 篇）
+### 任务攻略（49 篇）
 
 **AI 工具**（14）
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
@@ -96,7 +96,8 @@
 - [Gemini 4 Hydrogen 国内怎么用：免费额度够不够日常](https://haiwanai.com/scenario/ai/gemini-4-hydrogen-cn/) · 2026-11-18
 - [GPT-6.2 找不到 Astra：2026 年 11 月先查这三处](https://haiwanai.com/scenario/ai/gpt-6-2-astra-entry/) · 2026-11-18
 
-**跨境卖家**（10）
+**跨境卖家**（11）
+- [TikTok Shop 越南代扣 1% 企业所得税：每单扣多少、怎么算三笔（2026）](https://haiwanai.com/scenario/seller/tiktok-vn-cit-1pct/) · 2026-12-30
 - [亚马逊日本站锂电 12 月 30 日下架：卖家先查三组 ASIN（2026）](https://haiwanai.com/scenario/seller/amazon-jp-lithium/) · 2026-12-28
 - [印度站新规 1 月 1 日起划线价按 30 天最低价：卖家先改三处（2026）](https://haiwanai.com/scenario/seller/india-30day-price/) · 2026-12-27
 - [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/) · 2026-12-26
@@ -959,4 +960,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2026-12-30 17:57（UTC+8）· 最近提交 2026-12-30 18:20</sub>
+<sub>数据快照 2026-12-30 17:57（UTC+8）· 最近提交 2026-12-30 22:30</sub>
