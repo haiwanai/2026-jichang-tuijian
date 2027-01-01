@@ -17,17 +17,18 @@
 
 今日更新：无变动，价格与昨天一致。
 
-站内近 10 天新发布 18 篇：
+站内近 10 天新发布 19 篇：
+- [Grok 5 国内怎么用：先递 Beta 申请，别先买 Ultra（2027）](https://haiwanai.com/scenario/ai/grok-5-cn/) · 2027-01-01
 - [边缘节点 EdgeNova 跑路了吗？2026 年 12 月 31 日实测：一条反馈说连上不走流量、退款被拒，官网仍在正常售卖](https://haiwanai.com/paolu/yichang-tracking-20261231/) · 2026-12-31
 - [欧亚经济联盟跨境电商新规：Ozon 卖家元旦前先查三处（2026）](https://haiwanai.com/scenario/seller/eaeu-ecommerce-2027/) · 2026-12-31
 - [夜煞云跑路了吗？2026 年 12 月 31 日实测：官网自 12 月 30 日凌晨起连不上，CDN 提示页写「恢复时间未知」](https://haiwanai.com/paolu/yeshayun-paolu-evidence-20261231/) · 2026-12-31
 - [TikTok Shop 越南代扣 1% 企业所得税：每单扣多少、怎么算三笔（2026）](https://haiwanai.com/scenario/seller/tiktok-vn-cit-1pct/) · 2026-12-30
 - [帆桥机场（fanqiao.net）跑路了吗？2026 年 12 月 29 日实测：一条反馈说移动线路超时、20.90 元退款被拒，官网和节点状态页仍正常](https://haiwanai.com/paolu/yichang-tracking-20261229/) · 2026-12-29
-- [不用装 Xcode：Codex Cloud 手机做 iPhone 应用先查三处（2026）](https://haiwanai.com/scenario/dev/codex-cloud-ios-preview/) · 2026-12-29
 
 <a name="latest"></a>
 ## 🆕 站内最新发布
 
+- **2027-01-01** [Grok 5 国内怎么用：先递 Beta 申请，别先买 Ultra（2027）](https://haiwanai.com/scenario/ai/grok-5-cn/)
 - **2026-12-31** [边缘节点 EdgeNova 跑路了吗？2026 年 12 月 31 日实测：一条反馈说连上不走流量、退款被拒，官网仍在正常售卖](https://haiwanai.com/paolu/yichang-tracking-20261231/)
 - **2026-12-31** [欧亚经济联盟跨境电商新规：Ozon 卖家元旦前先查三处（2026）](https://haiwanai.com/scenario/seller/eaeu-ecommerce-2027/)
 - **2026-12-31** [夜煞云跑路了吗？2026 年 12 月 31 日实测：官网自 12 月 30 日凌晨起连不上，CDN 提示页写「恢复时间未知」](https://haiwanai.com/paolu/yeshayun-paolu-evidence-20261231/)
@@ -41,11 +42,10 @@
 - **2026-12-26** [飞鸟机场（FlyingBird）跑路了吗？2026 年 12 月 26 日实测：三年老用户报流量被异常扣光，官网入口只剩空壳](https://haiwanai.com/paolu/yichang-tracking-20261226/)
 - **2026-12-26** [Shopee 面单不规范 1 月 1 日起向卖家收费：先查三处打单（2026）](https://haiwanai.com/scenario/seller/shopee-label-fee/)
 - **2026-12-25** [星岛梦跑路了吗？2026 年 12 月 25 日最新实测：再增两条独立反馈，第三方复查维持高危](https://haiwanai.com/paolu/yichang-tracking-20261225/)
-- **2026-12-25** [俄罗斯跨境 22% 增值税 1 月 1 日代扣：含税价怎么算（2026）](https://haiwanai.com/scenario/seller/russia-vat-22/)
 
 完整栏目：[任务攻略](https://haiwanai.com/scenario/) · [机场深评](https://haiwanai.com/review/) · [跑路预警](https://haiwanai.com/paolu/)
 
-## 📚 站内内容目录（107 篇）
+## 📚 站内内容目录（108 篇）
 
 ### 机场深评（28 篇）
 
@@ -78,9 +78,10 @@
 - [2026年CyberGuard机场测评：四档订阅都挂着「特惠双倍」，三个不限时包一格没沾](https://haiwanai.com/review/cyberguard/) · 2026-11-18
 - [2026年BoostNet机场测评：「爆款」200G 半年付与 400G 季付是同一个 1200GB，还多收 40 元](https://haiwanai.com/review/boostnet/) · 2026-11-18
 
-### 任务攻略（50 篇）
+### 任务攻略（51 篇）
 
-**AI 工具**（14）
+**AI 工具**（15）
+- [Grok 5 国内怎么用：先递 Beta 申请，别先买 Ultra（2027）](https://haiwanai.com/scenario/ai/grok-5-cn/) · 2027-01-01
 - [Claude Sonnet 5.6 国内怎么用：免费版默认先查三处（2026）](https://haiwanai.com/scenario/ai/claude-5-6-cn/) · 2026-12-22
 - [GPT-Live-1.2 国内怎么用：ChatGPT 视频通话先查三处（2026）](https://haiwanai.com/scenario/ai/gpt-live-1-2-cn/) · 2026-12-19
 - [Claude 被封怎么申诉：2026 年 12 月先别注册新号，核对三处](https://haiwanai.com/scenario/ai/claude-misban-appeal/) · 2026-12-17
@@ -936,4 +937,4 @@
 - 我们不做代购、不收上架费；推广链接在表格里直接标出，不藏在文末。
 - 「标称带宽」「流媒体解锁」均为商家标注，本站未做商用测速，数据里没有的写「未标注」。
 
-<sub>数据快照 2027-01-01 17:59（UTC+8）· 最近提交 2027-01-01 18:20</sub>
+<sub>数据快照 2027-01-01 17:59（UTC+8）· 最近提交 2027-01-01 22:30</sub>
